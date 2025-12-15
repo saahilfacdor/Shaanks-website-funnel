@@ -17,7 +17,7 @@ const mockAnalysis = {
 
 export async function POST(req: Request) {
   try {
-    const { userUrl, competitorUrl, industry, revenue } = await req.json();
+    const { userUrl, competitorUrl, industry } = await req.json();
 
     const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 

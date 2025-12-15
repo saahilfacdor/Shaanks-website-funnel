@@ -2,7 +2,6 @@
 
 import { motion } from 'framer-motion';
 import { Check, Star, Shield, ArrowRight } from 'lucide-react';
-import { useRouter } from 'next/navigation';
 
 const packages = [
   {
@@ -109,7 +108,6 @@ const testimonials = [
 ];
 
 export default function SolutionsPage() {
-  const router = useRouter();
 
   const fadeUp = {
     initial: { opacity: 0, y: 40 },
@@ -237,7 +235,7 @@ export default function SolutionsPage() {
 
                 {/* Features */}
                 <div className="mb-8">
-                  <p className="font-semibold text-[#0F0F0F] mb-4">What's Included</p>
+                  <p className="font-semibold text-[#0F0F0F] mb-4">What&apos;s Included</p>
                   <ul className="space-y-3">
                     {pkg.features.map((feature, i) => (
                       <li key={i} className="flex items-start gap-3">
@@ -388,7 +386,7 @@ export default function SolutionsPage() {
             className="bg-white rounded-2xl p-8 text-left"
             {...fadeUp}
           >
-            <p className="font-semibold text-[#0F0F0F] mb-6">What we'll cover:</p>
+            <p className="font-semibold text-[#0F0F0F] mb-6">What we&apos;ll cover:</p>
             <ul className="space-y-3">
               {[
                 'Review your website assessment',
@@ -439,7 +437,7 @@ export default function SolutionsPage() {
                       ))}
                     </div>
                     <p className="text-lg italic text-[#0F0F0F] mb-4">
-                      "{testimonial.quote}"
+                      &quot;{testimonial.quote}&quot;
                     </p>
                     <p className="font-semibold text-[#0F0F0F]">
                       {testimonial.author}
@@ -493,7 +491,7 @@ export default function SolutionsPage() {
                       100% Satisfaction Guarantee
                     </p>
                     <p className="text-[#6B6B6B]">
-                      If you're not happy with the first draft, we'll revise until you are.
+                      If you&apos;re not happy with the first draft, we&apos;ll revise until you are.
                       No questions asked.
                     </p>
                   </div>

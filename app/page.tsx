@@ -44,7 +44,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Answer 15 quick questions and get a personalized analysis of your website's potential
+            Answer 15 quick questions and get a personalized analysis of your website&apos;s potential
           </motion.p>
 
           <motion.div

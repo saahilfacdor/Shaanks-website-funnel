@@ -64,27 +64,20 @@ const mockLeaks = [
 function ResultsContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
-  const [analysis, setAnalysis] = useState<any>(null);
   const [loading, setLoading] = useState(true);
 
   const score = parseInt(searchParams.get('score') || '0');
   const classification = searchParams.get('classification') || 'Cold';
-  const competitorUrl = searchParams.get('competitor') || '';
 
   const color = getClassificationColor(classification);
   const grade = getClassificationGrade(classification);
   const emoji = getClassificationEmoji(classification);
 
   useEffect(() => {
-    const loadAnalysis = async () => {
-      // Simulate loading
-      setTimeout(() => {
-        setAnalysis({ breakdown: mockBreakdown, leaks: mockLeaks });
-        setLoading(false);
-      }, 1000);
-    };
-
-    loadAnalysis();
+    // Simulate loading
+    setTimeout(() => {
+      setLoading(false);
+    }, 1000);
   }, []);
 
   const fadeUp = {
@@ -114,7 +107,7 @@ function ResultsContent() {
               Your Website Transformation Report
             </p>
             <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
-              Here's What's{' '}
+              Here&apos;s What&apos;s{' '}
               <span className="text-[#FF5C00]">[Holding You Back]</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-300">
